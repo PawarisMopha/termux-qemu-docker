@@ -1,0 +1,22 @@
+vm:
+    cpus: 1
+    memory: "2048"
+    bios: /data/data/com.termux/files/usr/share/qemu/edk2-aarch64-code.fd
+    bios_vars: /data/data/com.termux/files/usr/share/qemu/edk2-arm-vars.fd
+    disk_path: /data/data/com.termux/files/home/.termux-qemu-docker/alpine.img
+    disk_size_gb: 10
+    ssh_port: 2222
+    ssh_user: termux
+    ssh_password: X7F6JBVY5MFXFI2BJW7NCA2I7B
+    use_kvm: false
+alpine_setup:
+    version: 3.24.1
+    mirror: https://dl-cdn.alpinelinux.org/alpine
+    arch: aarch64
+    bootstrap: tiny
+    timezone: UTC
+mounts:
+    - /data/data/com.termux/files/home
+    - /data/data/com.termux/files/usr/tmp
+provision:
+    commands: []
